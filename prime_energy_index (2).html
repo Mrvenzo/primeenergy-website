@@ -1,0 +1,292 @@
+<!--
+PrimeEnergy - index.html (Single-file static site)
+Instructions:
+1. Save this file as index.html and open in a browser.
+2. This uses Tailwind Play CDN for styling. For production, install Tailwind properly.
+3. Replace image URLs, company text, and contact form handling as needed.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrimeEnergy Oil & Gas Ltd — Powering the Future Responsibly</title>
+  <meta name="description" content="PrimeEnergy Oil & Gas Ltd — Exploration, Drilling, Production, Logistics. Sustainability focused energy solutions." />
+  <!-- Tailwind Play CDN (good for prototype). Replace with proper Tailwind build in production -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom styles */
+    .hero-bg { background-image: linear-gradient(rgba(2,6,23,0.45), rgba(2,6,23,0.45)); }
+    .glass { background: rgba(255,255,255,0.55); backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-slate-50">
+  <!-- NAV -->
+  <header class="bg-white/80 backdrop-blur sticky top-0 z-50 shadow">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-lg bg-gradient-to-tr from-sky-600 to-amber-400 flex items-center justify-center text-white font-bold">PE</div>
+        <div>
+          <div class="font-semibold">PrimeEnergy Oil & Gas Ltd</div>
+          <div class="text-xs text-slate-500">Powering the Future Responsibly</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#home" class="hover:text-sky-600">Home</a>
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#services" class="hover:text-sky-600">Services</a>
+        <a href="#projects" class="hover:text-sky-600">Projects</a>
+        <a href="#sustainability" class="hover:text-sky-600">Sustainability</a>
+        <a href="#careers" class="hover:text-sky-600">Careers</a>
+        <a href="#contact" class="bg-sky-600 text-white px-3 py-2 rounded text-sm">Contact</a>
+      </nav>
+      <div class="md:hidden">
+        <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" aria-label="menu" class="p-2 rounded hover:bg-slate-100">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-6 pb-4">
+      <nav class="flex flex-col gap-2">
+        <a href="#home" class="py-2">Home</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#services" class="py-2">Services</a>
+        <a href="#projects" class="py-2">Projects</a>
+        <a href="#sustainability" class="py-2">Sustainability</a>
+        <a href="#careers" class="py-2">Careers</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative hero-bg" style="background-image: url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f0a5d6d6f8f3f1a3a0a8a8b7f1c2a9d'); background-size: cover; background-position: center;">
+    <div class="bg-gradient-to-b from-black/30 to-black/40">
+      <div class="max-w-7xl mx-auto px-6 py-32 text-white">
+        <div class="max-w-3xl">
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">PrimeEnergy Oil & Gas Ltd</h1>
+          <p class="mt-4 text-lg text-slate-200">Powering the Future Responsibly — integrated energy solutions across upstream, midstream and downstream.</p>
+          <div class="mt-8 flex gap-4">
+            <a href="#projects" class="px-5 py-3 bg-amber-400 text-slate-900 rounded font-semibold shadow">Our Projects</a>
+            <a href="#contact" class="px-5 py-3 border border-white/30 rounded">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-semibold">About PrimeEnergy</h2>
+        <p class="mt-4 text-slate-600">PrimeEnergy is a full-service oil & gas company delivering exploration, drilling, production and logistics solutions. With world-class safety standards and a commitment to environmental stewardship, we develop responsible energy projects that power communities and industries.</p>
+        <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <li class="flex items-start gap-3">
+            <div class="text-2xl">🛰️</div>
+            <div>
+              <div class="font-medium">Exploration</div>
+              <div class="text-sm text-slate-500">Seismic surveys and reservoir evaluation.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="text-2xl">⛏️</div>
+            <div>
+              <div class="font-medium">Drilling</div>
+              <div class="text-sm text-slate-500">Safe and efficient drilling operations.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="text-2xl">⚙️</div>
+            <div>
+              <div class="font-medium">Production</div>
+              <div class="text-sm text-slate-500">Optimized production & maintenance.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="text-2xl">🚚</div>
+            <div>
+              <div class="font-medium">Logistics</div>
+              <div class="text-sm text-slate-500">Pipelines, marine and distribution.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f4a4c6b9b7d1b2c8e6f7a6c" alt="Refinery" class="rounded-lg shadow-lg w-full object-cover h-64" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-white py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold">Our Services</h3>
+      <p class="mt-2 text-slate-500">Comprehensive services across the oil & gas value-chain.</p>
+      <div class="mt-8 grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="p-6 rounded-lg glass shadow">
+          <div class="text-3xl">🛰️</div>
+          <h4 class="mt-4 font-semibold">Exploration & Appraisal</h4>
+          <p class="mt-2 text-sm text-slate-600">Seismic surveys, geoscience, and reservoir modelling for accurate discovery decisions.</p>
+        </div>
+        <div class="p-6 rounded-lg glass shadow">
+          <div class="text-3xl">⛏️</div>
+          <h4 class="mt-4 font-semibold">Drilling & Completions</h4>
+          <p class="mt-2 text-sm text-slate-600">Managed drilling campaigns and best-in-class completions technology.</p>
+        </div>
+        <div class="p-6 rounded-lg glass shadow">
+          <div class="text-3xl">⚙️</div>
+          <h4 class="mt-4 font-semibold">Production Operations</h4>
+          <p class="mt-2 text-sm text-slate-600">Well operations, interventions, and asset optimization for sustained uptime.</p>
+        </div>
+        <div class="p-6 rounded-lg glass shadow">
+          <div class="text-3xl">🚚</div>
+          <h4 class="mt-4 font-semibold">Transportation & Logistics</h4>
+          <p class="mt-2 text-sm text-slate-600">Pipeline management, contracting, and marine logistics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-7xl mx-auto px-6 py-16">
+    <h3 class="text-2xl font-semibold">Selected Projects</h3>
+    <p class="mt-2 text-slate-500">Delivering complex projects with safety and efficiency.</p>
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <article class="rounded overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f4a4c6b9b7d1b2c8e6f7a6c" alt="North Sea Platform" class="w-full h-44 object-cover" />
+        <div class="p-4">
+          <div class="text-xs text-amber-500 font-semibold">Onshore/Offshore</div>
+          <h4 class="mt-2 font-semibold">North Sea Platform Upgrade</h4>
+          <p class="mt-2 text-sm text-slate-600">Platform modernization to extend field life and improve safety systems.</p>
+        </div>
+      </article>
+
+      <article class="rounded overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1525576196821-9d2f0e0671d0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6e2f3b9c5d8f2a1c9b0e4f1d" alt="Pipeline" class="w-full h-44 object-cover" />
+        <div class="p-4">
+          <div class="text-xs text-amber-500 font-semibold">Midstream</div>
+          <h4 class="mt-2 font-semibold">Trans-Regional Pipeline</h4>
+          <p class="mt-2 text-sm text-slate-600">Large-scale pipeline delivering to regional hubs with integrity monitoring.</p>
+        </div>
+      </article>
+
+      <article class="rounded overflow-hidden shadow-lg bg-white">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f0a5d6d6f8f3f1a3a0a8a8b7f1c2a9d" alt="Field Development" class="w-full h-44 object-cover" />
+        <div class="p-4">
+          <div class="text-xs text-amber-500 font-semibold">Upstream</div>
+          <h4 class="mt-2 font-semibold">Integrated Field Development</h4>
+          <p class="mt-2 text-sm text-slate-600">From discovery to production start-up — end-to-end field delivery.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SUSTAINABILITY -->
+  <section id="sustainability" class="bg-slate-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl font-semibold">Sustainability & Environment</h3>
+        <p class="mt-4 text-slate-300">We prioritize environmental stewardship and community development. Our sustainability programs focus on emissions reduction, biodiversity protection, and local capacity building.</p>
+        <ul class="mt-6 space-y-3 text-slate-300">
+          <li>• Methane-reduction programs & remote monitoring.</li>
+          <li>• Waste minimization and safe decommissioning practices.</li>
+          <li>• Local hiring, training, and community investment.</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b9a3d2f4e5c1b7a8f0d2c3e" alt="Sustainability" class="rounded-lg shadow-lg w-full object-cover h-64" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREERS -->
+  <section id="careers" class="max-w-7xl mx-auto px-6 py-16">
+    <h3 class="text-2xl font-semibold">Careers</h3>
+    <p class="mt-2 text-slate-500">Join PrimeEnergy — we hire engineers, technologists, HSE specialists, and field personnel. We offer competitive packages and career development plans.</p>
+    <div class="mt-6 grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-lg bg-white shadow">
+        <h4 class="font-semibold">Field Engineer</h4>
+        <p class="text-sm text-slate-600 mt-2">Experience in drilling or production operations preferred.</p>
+        <a href="#contact" class="mt-4 inline-block text-sm text-sky-600">Apply</a>
+      </div>
+      <div class="p-6 rounded-lg bg-white shadow">
+        <h4 class="font-semibold">HSE Specialist</h4>
+        <p class="text-sm text-slate-600 mt-2">Proven track record in operations HSE management.</p>
+        <a href="#contact" class="mt-4 inline-block text-sm text-sky-600">Apply</a>
+      </div>
+      <div class="p-6 rounded-lg bg-white shadow">
+        <h4 class="font-semibold">Logistics Coordinator</h4>
+        <p class="text-sm text-slate-600 mt-2">Experience managing marine and land logistics.</p>
+        <a href="#contact" class="mt-4 inline-block text-sm text-sky-600">Apply</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-white py-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl font-semibold">Contact Us</h3>
+        <p class="mt-2 text-slate-500">Get in touch for project enquiries, partnerships or careers.</p>
+        <div class="mt-6 space-y-3 text-sm text-slate-600">
+          <div><span class="font-medium">Head Office:</span> 123 Energy Avenue, Lagos</div>
+          <div><span class="font-medium">Email:</span> info@primeenergy.example</div>
+          <div><span class="font-medium">Phone:</span> +234 800 000 0000</div>
+        </div>
+
+        <div class="mt-8">
+          <h4 class="font-medium">Subscribe to our newsletter</h4>
+          <form onsubmit="event.preventDefault(); alert('Thanks — subscription simulated. Replace with real backend.');" class="mt-4 flex gap-2 max-w-md">
+            <input type="email" required placeholder="Email address" class="flex-1 px-4 py-2 border rounded" />
+            <button class="px-4 py-2 bg-sky-600 text-white rounded">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div>
+        <form onsubmit="event.preventDefault(); alert('Contact form simulated. Hook up a backend or email service.');" class="bg-slate-50 p-6 rounded-lg shadow">
+          <div class="grid gap-4">
+            <input type="text" placeholder="Full name" class="px-4 py-2 border rounded" required />
+            <input type="email" placeholder="Email address" class="px-4 py-2 border rounded" required />
+            <input type="text" placeholder="Subject" class="px-4 py-2 border rounded" />
+            <textarea placeholder="Message" rows="5" class="px-4 py-2 border rounded" required></textarea>
+            <div class="flex items-center justify-between">
+              <button class="px-4 py-2 bg-amber-400 text-slate-900 rounded font-semibold">Send Message</button>
+              <div class="text-xs text-slate-500">We reply within 48 hours (simulated)</div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-800 text-slate-200 py-8">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+      <div>
+        <div class="font-semibold">PrimeEnergy Oil & Gas Ltd</div>
+        <div class="text-sm text-slate-400 mt-2">Powering the Future Responsibly — © <span id="year"></span></div>
+      </div>
+      <div>
+        <div class="font-medium">Quick Links</div>
+        <ul class="mt-2 text-sm text-slate-400 space-y-1">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#careers">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-medium">Follow Us</div>
+        <div class="mt-2 flex gap-3 text-slate-400">
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
